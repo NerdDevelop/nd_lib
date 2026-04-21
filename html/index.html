@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>nd_lib</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="demo" class="hidden">
+      <div class="demoWrap">
+        <div class="demoCard">
+          <div class="demoHdr">
+            <div class="demoTtl">nd_lib Demo</div>
+            <div class="demoSub">Open in Chrome to preview minigames</div>
+          </div>
+          <div class="demoBtns">
+            <button data-demo="timing">Timing</button>
+            <button data-demo="sequence">Sequence</button>
+            <button data-demo="typing">Typing</button>
+            <button data-demo="pattern">Pattern</button>
+            <button data-demo="dial">Dial</button>
+          </div>
+          <div class="demoNote">Tip: press ESC to close a minigame.</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="root" class="hidden">
+      <div class="wrap">
+        <div class="card">
+          <div class="hdr">
+            <div class="ttl" id="title">Minigame</div>
+            <div class="sub" id="subtitle">—</div>
+          </div>
+
+          <div id="timing" class="game hidden">
+            <div class="bar">
+              <div class="good" id="goodZone"></div>
+              <div class="marker" id="marker"></div>
+            </div>
+            <div class="hint" id="hintSpace1">—</div>
+          </div>
+
+          <div id="sequence" class="game hidden">
+            <div class="grid" id="seqGrid"></div>
+            <div class="seqHint" id="seqHint">—</div>
+          </div>
+
+          <div id="typing" class="game hidden">
+            <div class="code" id="code"></div>
+            <input id="codeInput" class="inp" autocomplete="off" spellcheck="false" />
+          </div>
+
+          <div id="pattern" class="game hidden">
+            <div class="grid" id="patGrid"></div>
+            <div class="seqHint" id="patHint">—</div>
+          </div>
+
+          <div id="dial" class="game hidden">
+            <div class="dial">
+              <div class="dialRing"></div>
+              <div class="dialNeedle" id="dialNeedle"></div>
+              <div class="dialZone" id="dialZone"></div>
+            </div>
+            <div class="hint" id="hintSpace2">—</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+

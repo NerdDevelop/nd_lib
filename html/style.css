@@ -1,0 +1,217 @@
+:root{
+  --bg: rgba(12,12,18,.92);
+  --card: rgba(255,255,255,.06);
+  --border: rgba(255,255,255,.10);
+  --text: #f2f2ff;
+  --muted: rgba(242,242,255,.64);
+  --accent: #ff2d6c;
+  --accent2:#7c5cff;
+  --ok:#25d48a;
+  --warn:#ffb020;
+  --bad:#ff3b5e;
+}
+*{ box-sizing: border-box; }
+html,body{ height:100%; margin:0; font-family: system-ui, "Segoe UI", Tahoma, Arial; color:var(--text); }
+body{ background: transparent; overflow:hidden; }
+.hidden{ display:none !important; }
+
+.demoWrap{
+  position: fixed;
+  inset: 0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: radial-gradient(120% 90% at 50% 0%, rgba(255,45,108,.12), rgba(0,0,0,0) 60%),
+              radial-gradient(120% 90% at 0% 100%, rgba(124,92,255,.10), rgba(0,0,0,0) 60%),
+              rgba(8,8,12,.92);
+}
+.demoCard{
+  width: 520px;
+  border-radius: 18px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  box-shadow: 0 30px 120px rgba(0,0,0,.55);
+  overflow:hidden;
+}
+.demoHdr{
+  padding: 16px 18px 12px 18px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  background: linear-gradient(90deg, rgba(255,45,108,.14), rgba(124,92,255,.10));
+}
+.demoTtl{ font-weight: 900; letter-spacing: .2px; font-size: 16px; }
+.demoSub{ margin-top: 6px; font-size: 12px; color: var(--muted); }
+.demoBtns{
+  padding: 16px 18px;
+  display:grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+.demoBtns button{
+  all: unset;
+  cursor: pointer;
+  text-align:center;
+  padding: 10px 10px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+  font-weight: 900;
+  font-size: 12px;
+}
+.demoBtns button:hover{
+  border-color: rgba(255,255,255,.18);
+  background: rgba(255,255,255,.08);
+}
+.demoNote{
+  padding: 0 18px 16px 18px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.wrap{
+  position: fixed;
+  inset: 0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.card{
+  width: 440px;
+  border-radius: 18px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  box-shadow: 0 30px 120px rgba(0,0,0,.55);
+  overflow:hidden;
+}
+.hdr{
+  padding: 14px 16px 10px 16px;
+  background: linear-gradient(90deg, rgba(255,45,108,.14), rgba(124,92,255,.10));
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.ttl{ font-weight: 900; letter-spacing:.2px; }
+.sub{ margin-top:4px; font-size: 12px; color: var(--muted); }
+.game{ padding: 16px; }
+
+.bar{
+  position: relative;
+  height: 14px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.10);
+  overflow:hidden;
+}
+.good{
+  position:absolute;
+  top:0; bottom:0;
+  left: 30%;
+  width: 18%;
+  background: linear-gradient(90deg, rgba(37,212,138,.65), rgba(255,176,32,.55));
+}
+.marker{
+  position:absolute;
+  top:-6px;
+  width: 10px;
+  height: 26px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--accent), var(--accent2));
+  box-shadow: 0 0 24px rgba(255,45,108,.35);
+}
+.hint{
+  margin-top: 12px;
+  display:inline-block;
+  padding: 8px 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+  font-weight: 900;
+  letter-spacing:.8px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.cell{
+  height: 90px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+  transition: transform .12s ease, background .12s ease;
+}
+.cell.flash{
+  background: rgba(255,45,108,.28);
+  border-color: rgba(255,45,108,.45);
+  transform: scale(1.02);
+}
+.cell.ok{
+  background: rgba(37,212,138,.18);
+  border-color: rgba(37,212,138,.35);
+}
+.cell.bad{
+  background: rgba(255,59,94,.18);
+  border-color: rgba(255,59,94,.35);
+}
+.seqHint{
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.code{
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  padding: 12px 12px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+}
+.inp{
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px 12px;
+  border-radius: 14px;
+  background: rgba(0,0,0,.28);
+  border: 1px solid rgba(255,255,255,.10);
+  color: var(--text);
+  font-size: 16px;
+  outline:none;
+}
+.inp:focus{ border-color: rgba(255,45,108,.35); }
+
+.dial{
+  position: relative;
+  width: 240px;
+  height: 240px;
+  margin: 0 auto;
+}
+.dialRing{
+  position:absolute;
+  inset:0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255,45,108,.12), rgba(124,92,255,.08) 55%, rgba(255,255,255,.04));
+  border: 1px solid rgba(255,255,255,.12);
+}
+.dialNeedle{
+  position:absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 112px;
+  transform-origin: 50% 92%;
+  transform: translate(-50%,-92%) rotate(0deg);
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--accent), var(--accent2));
+}
+.dialZone{
+  position:absolute;
+  left: 50%;
+  top: 50%;
+  width: 220px;
+  height: 220px;
+  transform: translate(-50%,-50%);
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, rgba(37,212,138,.0) 0deg, rgba(37,212,138,.0) 300deg, rgba(37,212,138,.35) 300deg, rgba(37,212,138,.35) 330deg, rgba(37,212,138,.0) 330deg);
+  mask: radial-gradient(circle, transparent 55%, black 56%);
+}
+
